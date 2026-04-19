@@ -1,0 +1,160 @@
+
+=================================================================
+STEP 1: Schedule comparison (4 schedules × 48³ × 3000 steps)
+=================================================================
+
+============================================================
+  Running schedule: A_staged
+============================================================
+  step   300/3000 | stage=exploration  | F=-0.00000 | euler=-0.00042 | gs=-0.0298 | std=0.0079
+  step   600/3000 | stage=exploration  | F=-0.00018 | euler=-0.00042 | gs=-0.0389 | std=0.0939
+  step   900/3000 | stage=exploration  | F=-0.00033 | euler=-0.00037 | gs=-0.0366 | std=0.1501
+  step  1200/3000 | stage=bias         | F=-0.00348 | euler=-0.00033 | gs=-0.0221 | std=0.2953
+  step  1500/3000 | stage=bias         | F=-0.00355 | euler=-0.00028 | gs=-0.0160 | std=0.3001
+  step  1800/3000 | stage=bias         | F=-0.00357 | euler=-0.00027 | gs=-0.0107 | std=0.3015
+  step  2100/3000 | stage=lock         | F=-0.00356 | euler=-0.00027 | gs=-0.0062 | std=0.2992
+  step  2400/3000 | stage=lock         | F=-0.00303 | euler=-0.00027 | gs=-0.0022 | std=0.2433
+  step  2700/3000 | stage=lock         | F=-0.00303 | euler=-0.00028 | gs=0.0000 | std=0.2434
+  step  3000/3000 | stage=lock         | F=-0.00304 | euler=-0.00027 | gs=0.0010 | std=0.2438
+  → gap_proxy=1.0000, robustness=1.0000, gs_final=0.0010
+
+============================================================
+  Running schedule: A_staged+topo
+============================================================
+  step   300/3000 | stage=exploration  | F=-0.00000 | euler=-0.00042 | gs=-0.0298 | std=0.0079
+  step   600/3000 | stage=exploration  | F=-0.00018 | euler=-0.00042 | gs=-0.0389 | std=0.0939
+  step   900/3000 | stage=exploration  | F=-0.00033 | euler=-0.00037 | gs=-0.0366 | std=0.1501
+  step  1200/3000 | stage=bias+topo    | F=-0.00335 | euler=-0.00030 | gs=0.1513 | std=0.2855
+  step  1500/3000 | stage=bias+topo    | F=-0.00350 | euler=-0.00018 | gs=0.3543 | std=0.3005
+  step  1800/3000 | stage=bias+topo    | F=-0.00371 | euler=-0.00008 | gs=0.4786 | std=0.3145
+  step  2100/3000 | stage=lock         | F=-0.00378 | euler=-0.00008 | gs=0.5363 | std=0.3156
+  step  2400/3000 | stage=lock         | F=-0.00345 | euler=-0.00008 | gs=0.5778 | std=0.2670
+  step  2700/3000 | stage=lock         | F=-0.00345 | euler=-0.00008 | gs=0.5776 | std=0.2670
+  step  3000/3000 | stage=lock         | F=-0.00345 | euler=-0.00008 | gs=0.5773 | std=0.2670
+  → gap_proxy=1.0000, robustness=1.0000, gs_final=0.5773
+
+============================================================
+  Running schedule: B_wrong_order
+============================================================
+  step   300/3000 | stage=bias         | F=-0.00311 | euler=-0.00057 | gs=-0.0257 | std=0.2648
+  step   600/3000 | stage=bias         | F=-0.00338 | euler=-0.00045 | gs=-0.0270 | std=0.2859
+  step   900/3000 | stage=bias         | F=-0.00347 | euler=-0.00039 | gs=-0.0249 | std=0.2944
+  step  1200/3000 | stage=exploration  | F=-0.00036 | euler=-0.00032 | gs=-0.0177 | std=0.1677
+  step  1500/3000 | stage=exploration  | F=-0.00036 | euler=-0.00030 | gs=-0.0144 | std=0.1649
+  step  1800/3000 | stage=exploration  | F=-0.00037 | euler=-0.00028 | gs=-0.0111 | std=0.1662
+  step  2100/3000 | stage=lock         | F=-0.00180 | euler=-0.00024 | gs=-0.0074 | std=0.1688
+  step  2400/3000 | stage=lock         | F=-0.00307 | euler=-0.00024 | gs=-0.0054 | std=0.2450
+  step  2700/3000 | stage=lock         | F=-0.00308 | euler=-0.00024 | gs=-0.0006 | std=0.2458
+  step  3000/3000 | stage=lock         | F=-0.00309 | euler=-0.00024 | gs=0.0040 | std=0.2463
+  → gap_proxy=1.0000, robustness=1.0000, gs_final=0.0040
+
+============================================================
+  Running schedule: C_static
+============================================================
+  step   300/3000 | stage=static       | F=-0.00311 | euler=-0.00057 | gs=-0.0257 | std=0.2648
+  step   600/3000 | stage=static       | F=-0.00338 | euler=-0.00045 | gs=-0.0270 | std=0.2859
+  step   900/3000 | stage=static       | F=-0.00347 | euler=-0.00039 | gs=-0.0249 | std=0.2944
+  step  1200/3000 | stage=static       | F=-0.00354 | euler=-0.00031 | gs=-0.0227 | std=0.2991
+  step  1500/3000 | stage=static       | F=-0.00356 | euler=-0.00033 | gs=-0.0220 | std=0.3013
+  step  1800/3000 | stage=static       | F=-0.00358 | euler=-0.00031 | gs=-0.0202 | std=0.3025
+  step  2100/3000 | stage=static       | F=14478.61642 | euler=-0.03404 | gs=0.0093 | std=11.6514
+  step  2400/3000 | stage=static       | F=3428961197809323208605696.00000 | euler=-0.02836 | gs=-0.0102 | std=1443047.7171
+  step  2700/3000 | stage=static       | F=942599761688514276022534498109122592848740352.00000 | euler=-0.02695 | gs=-0.0030 | std=185401281202.2147
+  step  3000/3000 | stage=static       | F=249476363275891526377938437299655320577590376026006498783984091136.00000 | euler=-0.02460 | gs=-0.0047 | std=23731869443016844.0000
+  → gap_proxy=1.0000, robustness=1.0000, gs_final=-0.0047
+
+Schedule comparison complete.
+
+=================================================================
+STEP 2: Curvature-loading sweep (5 P values × 48³ × 2500 steps)
+=================================================================
+
+  P=0.00  r_bias=0.0500
+  step   500/2500 | stage=exploration  | F=-0.00005 | euler=-0.00042 | gs=-0.0368 | std=0.0480
+  step  1000/2500 | stage=bias         | F=-0.00034 | euler=-0.00035 | gs=-0.0336 | std=0.1536
+  step  1500/2500 | stage=bias         | F=-0.00036 | euler=-0.00026 | gs=-0.0220 | std=0.1626
+  step  2000/2500 | stage=lock         | F=-0.00010 | euler=-0.00024 | gs=-0.0201 | std=0.0664
+  step  2500/2500 | stage=lock         | F=-0.00004 | euler=-0.00024 | gs=-0.0185 | std=0.0392
+  → gap=1.0000, rob=1.0000, lambda=14.8, gs=-0.0185
+
+  P=0.25  r_bias=0.0875
+  step   500/2500 | stage=exploration  | F=-0.00005 | euler=-0.00042 | gs=-0.0368 | std=0.0480
+  step  1000/2500 | stage=bias         | F=-0.00110 | euler=-0.00035 | gs=-0.0313 | std=0.2125
+  step  1500/2500 | stage=bias         | F=-0.00116 | euler=-0.00029 | gs=-0.0178 | std=0.2232
+  step  2000/2500 | stage=lock         | F=-0.00072 | euler=-0.00028 | gs=-0.0127 | std=0.1436
+  step  2500/2500 | stage=lock         | F=-0.00072 | euler=-0.00024 | gs=-0.0127 | std=0.1429
+  → gap=1.0000, rob=1.0000, lambda=14.8, gs=-0.0127
+
+  P=0.50  r_bias=0.1250
+  step   500/2500 | stage=exploration  | F=-0.00005 | euler=-0.00042 | gs=-0.0368 | std=0.0480
+  step  1000/2500 | stage=bias         | F=-0.00233 | euler=-0.00036 | gs=-0.0293 | std=0.2622
+  step  1500/2500 | stage=bias         | F=-0.00243 | euler=-0.00030 | gs=-0.0147 | std=0.2713
+  step  2000/2500 | stage=lock         | F=-0.00193 | euler=-0.00028 | gs=-0.0086 | std=0.2074
+  step  2500/2500 | stage=lock         | F=-0.00194 | euler=-0.00026 | gs=-0.0055 | std=0.2083
+  → gap=1.0000, rob=1.0000, lambda=14.8, gs=-0.0055
+
+  P=0.75  r_bias=0.1625
+  step   500/2500 | stage=exploration  | F=-0.00005 | euler=-0.00042 | gs=-0.0368 | std=0.0480
+  step  1000/2500 | stage=bias         | F=-0.00405 | euler=-0.00037 | gs=-0.0277 | std=0.3048
+  step  1500/2500 | stage=bias         | F=-0.00418 | euler=-0.00030 | gs=-0.0113 | std=0.3128
+  step  2000/2500 | stage=lock         | F=-0.00362 | euler=-0.00029 | gs=-0.0039 | std=0.2576
+  step  2500/2500 | stage=lock         | F=-0.00364 | euler=-0.00026 | gs=0.0020 | std=0.2584
+  → gap=1.0000, rob=1.0000, lambda=14.8, gs=0.0020
+
+  P=1.00  r_bias=0.2000
+  step   500/2500 | stage=exploration  | F=-0.00005 | euler=-0.00042 | gs=-0.0368 | std=0.0480
+  step  1000/2500 | stage=bias         | F=-0.00625 | euler=-0.00037 | gs=-0.0266 | std=0.3426
+  step  1500/2500 | stage=bias         | F=-0.00641 | euler=-0.00030 | gs=-0.0124 | std=0.3499
+  step  2000/2500 | stage=lock         | F=-0.00581 | euler=-0.00029 | gs=-0.0041 | std=0.3008
+  step  2500/2500 | stage=lock         | F=2005664.94178 | euler=-0.03382 | gs=0.0045 | std=39.4598
+  → gap=1.0000, rob=1.0000, lambda=11.0, gs=0.0045
+
+Curvature sweep complete.
+
+=================================================================
+STEP 3: Deformation sensitivity
+=================================================================
+  A_staged              : gap_drop=1.0000
+  A_staged+topo         : gap_drop=1.0000
+  B_wrong_order         : gap_drop=1.0000
+  C_static              : gap_drop=1.0000
+
+=================================================================
+STEP 4: Structure factors
+=================================================================
+  A_staged              : q_peak=0.4239  lambda=14.8
+  A_staged+topo         : q_peak=0.1745  lambda=36.0
+  B_wrong_order         : q_peak=0.4239  lambda=14.8
+  C_static              : q_peak=0.5735  lambda=11.0
+
+=================================================================
+SUMMARY TABLE
+=================================================================
+Schedule                 GS_final      Euler  Gap_proxy   Robustness   Gap_drop
+--------------------------------------------------------------------------------
+A_staged                   0.0010   -0.00027     1.0000       1.0000     1.0000
+A_staged+topo              0.5773   -0.00008     1.0000       1.0000     1.0000
+B_wrong_order              0.0040   -0.00024     1.0000       1.0000     1.0000
+C_static                  -0.0047   -0.02460     1.0000       1.0000     1.0000
+
+=================================================================
+Generating Figure 1: Unified model
+=================================================================
+Saved: /home/ubuntu/constraint-filter-gyroid/figures/unified_constraint_gyroid_model.png
+
+Generating Figure 2: Curvature-loading sweep
+Saved: /home/ubuntu/constraint-filter-gyroid/figures/curvature_loading_sweep.png
+
+Generating Figure 3: Morphology outcome space
+Saved: /home/ubuntu/constraint-filter-gyroid/figures/morphology_outcome_space.png
+
+Generating Figure 4: Gyroid level-set reference
+Saved: /home/ubuntu/constraint-filter-gyroid/figures/gyroid_level_set_reference.png
+
+=================================================================
+ALL FIGURES GENERATED SUCCESSFULLY
+=================================================================
+  unified_constraint_gyroid_model.png                  3460 KB
+  curvature_loading_sweep.png                           272 KB
+  morphology_outcome_space.png                          217 KB
+  gyroid_level_set_reference.png                        801 KB
